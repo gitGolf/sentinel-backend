@@ -4,6 +4,8 @@ from app.config import get_settings
 from app.stellar import network_status
 from app.routers import health, events, risk
 
+import utils.transport
+import utils.session
 settings = get_settings()
 
 app = FastAPI(
